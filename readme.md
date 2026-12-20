@@ -113,17 +113,23 @@ Tuned parameters:
 
 ---
 
+## 🏆 Result
+
+- **Best cross-validation accuracy: 81.26%** (stratified 5-fold, tuned CatBoost)
+
+---
+
 ## 📁 Project Structure
 
 ```
 .
-├── train.csv
-├── test.csv
-├── 1_EDA.ipynb
-├── 2_DataCleaning_FeatureEngineering.ipynb
-├── 3_Modeling.ipynb
-├── submission.csv
-└── README.md
+├── train.csv              # Kaggle training data
+├── test (1).csv           # Kaggle test data
+├── 1_EDA.ipynb            # Exploratory data analysis
+├── 2_DC_PR_FE.ipynb       # Data cleaning, preprocessing, feature engineering
+├── 3_BuildModel.ipynb     # CatBoost tuning and prediction
+├── submission.csv         # Kaggle predictions
+└── readme.md
 ```
 
 ---
@@ -161,3 +167,15 @@ Prediction
 - Hyperparameter Tuning
 - CatBoost
 - Machine Learning Classification
+
+---
+
+## ▶️ How to Run
+
+```bash
+git clone https://github.com/binhhy14/SpaceShip.git
+cd SpaceShip
+pip install pandas numpy matplotlib seaborn scikit-learn catboost jupyter
+```
+
+Run the notebooks in order: `1_EDA.ipynb` → `2_DC_PR_FE.ipynb` → `3_BuildModel.ipynb`.
